@@ -29,7 +29,7 @@ YELLOW = (255, 255, 0)
 TRAIL_COLOR = (200, 200, 200)
 
 try:
-    BG = pygame.transform.scale(pygame.image.load("spacee.jpg").convert(), (WIDTH, HEIGHT))
+    BG = pygame.transform.scale(pygame.image.load("spacee.jpeg").convert(), (WIDTH, HEIGHT))
     PLANET_IMG = pygame.transform.scale(pygame.image.load("planet.png").convert_alpha(), (PLANET_SIZE * 2, PLANET_SIZE * 2))
 except pygame.error:
     print("Warning: Image files not found. Using solid colors.")
